@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sensory Living | Sensory-Conscious Design for 4 Communities | accentUat</title>
+<meta name="description" content="Sensory-conscious design using natural, non-toxic materials for Sensory Seekers, Wellness Guardians, Earth Advocates and Neuro-Harmonizers. 20+ Years | Dulux Select | London.">
+
+<style>
+/* ========== RESET & BASE ========== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --purple: #6B4E8C;
+  --purple-dark: #4A3570;
+  --purple-light: #F3F0F8;
+  --green: #8BAF7C;
+  --green-dark: #2C5F3F;
+  --green-light: #F0F5F0;
+  --terra: #C4956A;
+  --cream: #F5F0E8;
+  --white: #FAFAF8;
+  --dark: #2C2C2C;
+  --mid: #6B6B6B;
+  --border: #E8E2D9;
+}
+
+html { scroll-behavior: smooth; }
+body { font-family: Georgia, 'Times New Roman', serif; color: var(--dark); background: var(--white); line-height: 1.7; overflow-x: hidden; }
+h1,h2,h3,h4 { font-family: Georgia, serif; line-height: 1.25; }
+p { font-family: Arial, sans-serif; line-height: 1.75; color: var(--mid); }
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+
+.container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 90px 0; }
+.section-alt { background: var(--cream); }
+.text-center { text-align: center; }
+
+.tag {
+  display: inline-block; font-family: Arial, sans-serif; font-size: 12px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; color: var(--purple); background: var(--purple-light);
+  padding: 6px 16px; border-radius: 50px; margin-bottom: 16px;
+}
+.tag-green { color: var(--green-dark); background: var(--green-light); }
+
+.section-title { font-size: clamp(28px, 4vw, 42px); color: var(--dark); margin-bottom: 16px; }
+.section-sub { font-size: 18px; color: var(--mid); max-width: 600px; margin: 0 auto 48px; font-family: Arial, sans-serif; }
+
+.btn {
+  display: inline-block; font-family: Arial, sans-serif; font-size: 15px; font-weight: 700;
+  padding: 16px 36px; border-radius: 50px; cursor: pointer; border: none; transition: all 0.25s;
+}
+.btn-primary { background: var(--purple); color: #fff; }
+.btn-primary:hover { background: var(--purple-dark); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(107,78,140,0.2); }
+.btn-outline { background: transparent; color: var(--purple); border: 2px solid var(--purple); }
+.btn-outline:hover { background: var(--purple); color: #fff; }
+
+/* ========== NAVIGATION ========== */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  background: rgba(250,250,248,0.96); backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border); padding: 0 24px;
+}
+.nav-inner {
+  max-width: 1140px; margin: 0 auto; height: 72px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-logo { font-size: 22px; font-weight: 700; color: var(--purple); }
+.nav-logo span {
+  font-size: 11px; color: var(--mid); display: block; font-family: Arial, sans-serif;
+  letter-spacing: 1.5px; text-transform: uppercase; font-weight: 400;
+}
+.nav-links { display: flex; gap: 32px; list-style: none; align-items: center; }
+.nav-links a { font-family: Arial, sans-serif; font-size: 14px; color: var(--mid); font-weight: 500; transition: color 0.2s; }
+.nav-links a:hover { color: var(--purple); }
+.nav-cta {
+  background: var(--purple); color: #fff; padding: 10px 24px; border-radius: 50px;
+  font-weight: 700; transition: all 0.2s;
+}
+.nav-cta:hover { background: var(--purple-dark); transform: translateY(-1px); }
+
+/* ========== HERO ========== */
+.hero {
+  min-height: 100vh; display: flex; align-items: center; padding-top: 72px;
+  background: linear-gradient(135deg, var(--purple-light) 0%, var(--cream) 50%, var(--green-light) 100%);
+}
+.hero-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 80px 0; }
+.hero-eyebrow {
+  font-family: Arial, sans-serif; font-size: 12px; font-weight: 700;
+  letter-spacing: 2.5px; text-transform: uppercase; color: var(--purple); margin-bottom: 20px;
+}
+.hero-title { font-size: clamp(36px, 5vw, 58px); color: var(--dark); margin-bottom: 24px; line-height: 1.15; }
+.hero-title em { font-style: italic; color: var(--purple); }
+.hero-desc { font-size: 18px; color: var(--mid); margin-bottom: 36px; font-family: Arial, sans-serif; }
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 48px; }
+.hero-trust { display: flex; gap: 24px; flex-wrap: wrap; }
+.trust-item {
+  display: flex; align-items: center; gap: 8px; font-family: Arial, sans-serif;
+  font-size: 13px; color: var(--mid); font-weight: 500;
+}
+.trust-icon {
+  width: 32px; height: 32px; background: var(--purple); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; color: #fff; font-size: 13px;
+}
+
+.hero-card-main {
+  background: #fff; border-radius: 24px; padding: 36px;
+  box-shadow: 0 8px 40px rgba(107,78,140,0.15);
+}
+.hero-card-title { font-size: 20px; color: var(--dark); margin-bottom: 24px; text-align: center; }
+.community-pills { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 20px; }
+.pill {
+  padding: 16px; border-radius: 16px; text-align: center; font-family: Arial, sans-serif;
+  font-size: 13px; font-weight: 700; cursor: pointer; transition: transform 0.2s;
+}
+.pill:hover { transform: scale(1.03); }
+.pill-icon { font-size: 24px; margin-bottom: 6px; }
+.pill-name { display: block; margin-bottom: 2px; }
+.pill-sub { font-weight: 400; font-size: 11px; opacity: 0.8; }
+.pill-1 { background: var(--purple-light); color: var(--purple); }
+.pill-2 { background: var(--green-light); color: var(--green-dark); }
+.pill-3 { background: #FFF5EC; color: #8B5E3C; }
+.pill-4 { background: #F0EEFA; color: var(--purple-dark); }
+
+/* ========== STATS BAR ========== */
+.stats-bar { background: var(--purple); padding: 50px 0; }
+.stats-inner { display: grid; grid-template-columns: repeat(4,1fr); gap: 32px; text-align: center; }
+.stat-number { font-size: 42px; color: #fff; font-weight: 700; margin-bottom: 6px; }
+.stat-label {
+  font-family: Arial, sans-serif; font-size: 13px; color: rgba(255,255,255,0.7);
+  text-transform: uppercase; letter-spacing: 1.5px; font-weight: 600;
+}
+
+/* ========== COMMUNITIES ========== */
+.communities-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 28px; margin-top: 56px; }
+.community-card {
+  background: #fff; border-radius: 24px; padding: 36px;
+  box-shadow: 0 4px 24px rgba(107,78,140,0.1); border: 1px solid var(--border);
+  transition: all 0.3s; position: relative; overflow: hidden;
+}
+.community-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+.card-1::before { background: var(--purple); }
+.card-2::before { background: var(--green); }
+.card-3::before { background: var(--terra); }
+.card-4::before { background: var(--purple-dark); }
+.community-card:hover { transform: translateY(-6px); box-shadow: 0 8px 40px rgba(107,78,140,0.15); }
+
+.card-icon { font-size: 36px; margin-bottom: 16px; }
+.card-community-label {
+  font-family: Arial, sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px;
+}
+.label-1 { color: var(--purple); }
+.label-2 { color: var(--green-dark); }
+.label-3 { color: #8B5E3C; }
+.label-4 { color: var(--purple-dark); }
+.card-name { font-size: 24px; color: var(--dark); margin-bottom: 6px; }
+.card-subtitle { font-family: Arial, sans-serif; font-size: 13px; color: var(--mid); margin-bottom: 20px; }
+.card-challenge {
+  background: var(--cream); border-radius: 12px; padding: 14px 18px; margin-bottom: 16px;
+  font-family: Arial, sans-serif; font-size: 13px; color: var(--mid);
+}
+.card-challenge strong {
+  display: block; color: var(--dark); margin-bottom: 4px;
+  font-size: 11px; text-transform: uppercase; letter-spacing: 1px;
+}
+.card-needs-title {
+  font-family: Arial, sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing: 1.5px; text-transform: uppercase; color: var(--mid); margin-bottom: 10px;
+}
+.needs-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
+.need-tag { font-family: Arial, sans-serif; font-size: 11px; padding: 4px 12px; border-radius: 20px; font-weight: 600; }
+.need-1 { background: var(--purple-light); color: var(--purple); }
+.need-2 { background: var(--green-light); color: var(--green-dark); }
+.need-3 { background: #FFF5EC; color: #8B5E3C; }
+.need-4 { background: #F0EEFA; color: var(--purple-dark); }
+.card-cta {
+  font-family: Arial, sans-serif; font-size: 13px; font-weight: 700;
+  display: inline-flex; align-items: center; gap: 6px; cursor: pointer;
+  background: none; border: none; padding: 0; transition: gap 0.2s;
+}
+.card-cta:hover { gap: 12px; }
+.cta-1 { color: var(--purple); }
+.cta-2 { color: var(--green-dark); }
+.cta-3 { color: #8B5E3C; }
+.cta-4 { color: var(--purple-dark); }
+
+/* ========== STEPS ========== */
+.steps-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 24px; margin-top: 56px; position: relative; }
+.steps-grid::before {
+  content: ''; position: absolute; top: 32px; left: 12%; right: 12%; height: 2px;
+  background: linear-gradient(90deg, var(--purple), var(--green)); z-index: 0;
+}
+.step-card { text-align: center; position: relative; z-index: 1; }
+.step-number {
+  width: 64px; height: 64px; border-radius: 50%; background: var(--purple); color: #fff;
+  display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700;
+  margin: 0 auto 20px; border: 4px solid var(--white); box-shadow: 0 4px 24px rgba(107,78,140,0.1);
+}
+.step-card:nth-child(2) .step-number { background: #8B7AAD; }
+.step-card:nth-child(3) .step-number { background: var(--green); }
+.step-card:nth-child(4) .step-number { background: var(--green-dark); }
+.step-title { font-size: 18px; color: var(--dark); margin-bottom: 10px; }
+.step-desc { font-family: Arial, sans-serif; font-size: 14px; color: var(--mid); }
+
+/* ========== QUIZ SECTION ========== */
+.quiz-section {
+  background: linear-gradient(135deg, var(--purple) 0%, var(--purple-dark) 100%);
+  padding: 100px 0; position: relative; overflow: hidden;
+}
+.quiz-section::before {
+  content: ''; position: absolute; top: -100px; right: -100px;
+  width: 400px; height: 400px; background: rgba(255,255,255,0.05); border-radius: 50%;
+}
+.quiz-inner { position: relative; z-index: 1; text-align: center; max-width: 700px; margin: 0 auto; }
+.quiz-tag {
+  display: inline-block; background: rgba(255,255,255,0.15); color: #fff;
+  font-family: Arial, sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; padding: 6px 20px;
+  border-radius: 50px; margin-bottom: 24px;
+}
+.quiz-title { font-size: clamp(28px,4vw,44px); color: #fff; margin-bottom: 20px; line-height: 1.2; }
+.quiz-desc {
+  font-family: Arial, sans-serif; font-size: 17px;
+  color: rgba(255,255,255,0.8); margin-bottom: 36px;
+}
+.quiz-communities { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 40px; }
+.quiz-pill {
+  background: rgba(255,255,255,0.15); color: #fff; font-family: Arial, sans-serif;
+  font-size: 13px; padding: 8px 18px; border-radius: 50px; font-weight: 600;
+}
+.quiz-note { font-family: Arial, sans-serif; font-size: 13px; color: rgba(255,255,255,0.6); margin-top: 14px; }
+
+/* ========== SERVICES ========== */
+.services-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 24px; margin-top: 56px; }
+.service-card {
+  background: #fff; border-radius: 24px; padding: 36px;
+  box-shadow: 0 4px 24px rgba(107,78,140,0.1); border: 1px solid var(--border);
+  transition: all 0.3s; text-align: center;
+}
+.service-card.featured {
+  background: var(--purple); border-color: var(--purple); transform: scale(1.04);
+}
+.service-card.featured .service-name,
+.service-card.featured .service-desc,
+.service-card.featured .service-price-note,
+.service-card.featured .service-list li { color: rgba(255,255,255,0.85); }
+.service-card.featured .service-price { color: #fff; }
+.service-card:hover:not(.featured) { transform: translateY(-6px); box-shadow: 0 8px 40px rgba(107,78,140,0.15); }
+.service-icon { font-size: 40px; margin-bottom: 20px; }
+.service-name { font-size: 22px; color: var(--dark); margin-bottom: 8px; }
+.service-desc { font-family: Arial, sans-serif; font-size: 14px; color: var(--mid); margin-bottom: 20px; }
+.service-price { font-size: 28px; color: var(--purple); font-weight: 700; margin-bottom: 4px; }
+.service-price-note { font-family: Arial, sans-serif; font-size: 12px; color: var(--mid); margin-bottom: 24px; }
+.service-list { list-style: none; text-align: left; margin-bottom: 28px; }
+.service-list li {
+  font-family: Arial, sans-serif; font-size: 13px; color: var(--mid);
+  padding: 8px 0; border-bottom: 1px solid var(--border);
+  display: flex; gap: 10px;
+}
+.service-list li::before { content: '✓'; color: var(--green); font-weight: 700; }
+.service-card.featured .service-list li { border-color: rgba(255,255,255,0.15); }
+.service-card.featured .service-list li::before { color: rgba(255,255,255,0.8); }
+
+/* ========== FOOTER ========== */
+footer { background: var(--dark); padding: 80px 0 40px; }
+.footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 60px; }
+.footer-brand-name { font-size: 24px; color: #fff; margin-bottom: 4px; }
+.footer-brand-sub {
+  font-family: Arial, sans-serif; font-size: 12px; color: rgba(255,255,255,0.5);
+  letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 16px;
+}
+.footer-desc {
+  font-family: Arial, sans-serif; font-size: 14px;
+  color: rgba(255,255,255,0.6); line-height: 1.8; margin-bottom: 24px;
+}
+.footer-social { display: flex; gap: 12px; }
+.social-link {
+  width: 40px; height: 40px; background: rgba(255,255,255,0.1); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; color: #fff;
+  font-family: Arial, sans-serif; font-weight: 700; font-size: 12px; transition: background 0.2s;
+}
+.social-link:hover { background: var(--purple); }
+.footer-col-title {
+  font-size: 14px; color: #fff; font-weight: 700; font-family: Arial, sans-serif;
+  letter-spacing: 0.5px; margin-bottom: 20px;
+}
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.footer-links a {
+  font-family: Arial, sans-serif; font-size: 14px;
+  color: rgba(255,255,255,0.6); transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--purple-light); }
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1); padding-top: 32px;
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+}
+.footer-copy { font-family: Arial, sans-serif; font-size: 13px; color: rgba(255,255,255,0.4); }
+
+/* ========== QUIZ MODAL ========== */
+.modal-overlay {
+  display: none; position: fixed; inset: 0; background: rgba(44,44,44,0.75);
+  z-index: 2000; align-items: center; justify-content: center; padding: 24px;
+}
+.modal-overlay.active { display: flex; }
+.modal {
+  background: #fff; border-radius: 24px; padding: 48px; max-width: 560px; width: 100%;
+  box-shadow: 0 8px 40px rgba(107,78,140,0.15); position: relative;
+  max-height: 90vh; overflow-y: auto;
+}
+.modal-close {
+  position: absolute; top: 20px; right: 20px; width: 36px; height: 36px;
+  background: var(--cream); border: none; border-radius: 50%; cursor: pointer;
+  font-size: 18px; display: flex; align-items: center; justify-content: center;
+  color: var(--mid); transition: background 0.2s;
+}
+.modal-close:hover { background: var(--border); }
+.modal-step { display: none; }
+.modal-step.active { display: block; }
+.modal-title { font-size: 24px; color: var(--dark); margin-bottom: 8px; }
+.modal-sub { font-family: Arial, sans-serif; font-size: 14px; color: var(--mid); margin-bottom: 28px; }
+.modal-progress { display: flex; gap: 6px; margin-bottom: 28px; }
+.progress-dot { height: 4px; flex: 1; background: var(--border); border-radius: 2px; transition: background 0.3s; }
+.progress-dot.done { background: var(--purple); }
+.modal-question { font-size: 17px; color: var(--dark); margin-bottom: 20px; line-height: 1.5; }
+.modal-options { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
+.modal-option {
+  padding: 14px 18px; border: 2px solid var(--border); border-radius: 12px;
+  cursor: pointer; font-family: Arial, sans-serif; font-size: 14px; color: var(--dark);
+  transition: all 0.2s; text-align: left; background: #fff; display: flex; gap: 12px;
+}
+.modal-option:hover { border-color: var(--purple); background: var(--purple-light); }
+.modal-option.selected { border-color: var(--purple); background: var(--purple-light); color: var(--purple); font-weight: 600; }
+.option-letter {
+  width: 26px; height: 26px; background: var(--cream); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; font-size: 11px;
+  font-weight: 700; color: var(--mid); flex-shrink: 0; transition: all 0.2s;
+}
+.modal-option.selected .option-letter { background: var(--purple); color: #fff; }
+.modal-input {
+  width: 100%; padding: 14px 18px; border: 2px solid var(--border); border-radius: 12px;
+  font-family: Arial, sans-serif; font-size: 15px; color: var(--dark);
+  margin-bottom: 12px; outline: none; transition: border-color 0.2s;
+}
+.modal-input:focus { border-color: var(--purple); }
+.result-card { border-radius: 16px; padding: 28px; text-align: center; margin-bottom: 24px; }
+.result-icon { font-size: 52px; margin-bottom: 12px; }
+.result-label {
+  font-family: Arial, sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing: 2px; text-transform: uppercase; margin-bottom: 6px;
+}
+.result-name { font-size: 28px; margin-bottom: 8px; }
+.result-sub { font-family: Arial, sans-serif; font-size: 13px; margin-bottom: 12px; opacity: 0.7; }
+.result-desc { font-family: Arial, sans-serif; font-size: 14px; line-height: 1.65; }
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 960px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .communities-grid { grid-template-columns: 1fr; }
+  .steps-grid { grid-template-columns: repeat(2,1fr); }
+  .steps-grid::before { display: none; }
+  .services-grid { grid-template-columns: 1fr; }
+  .service-card.featured { transform: scale(1); }
+  .stats-inner { grid-template-columns: repeat(2,1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .nav-links { display: none; }
+}
+@media (max-width: 600px) {
+  .steps-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .community-pills { grid-template-columns: 1fr; }
+  .modal { padding: 28px 20px; }
+  .section { padding: 60px 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo">
+      Sensory Living
+      <span>by accentUat Design &amp; Decor</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#communities">Communities</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#quiz-section" class="nav-cta">Free Quiz</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <p class="hero-eyebrow">Sensory-Conscious Design · London, UK</p>
+        <h1 class="hero-title">Spaces That Honor<br><em>Your Awareness</em></h1>
+        <p class="hero-desc">Natural, non-toxic design for 4 distinct communities: Sensory Seekers, Wellness Guardians, Earth Advocates and Neuro-Harmonizers. 20+ years creating spaces that work with your nervous system, not against it.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="openQuiz()">Discover Your Community →</button>
+          <a href="#services" class="btn btn-outline">View Services</a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item"><div class="trust-icon">✓</div><span>20+ Years Experience</span></div>
+          <div class="trust-item"><div class="trust-icon">★</div><span>Dulux Select Accredited</span></div>
+          <div class="trust-item"><div class="trust-icon">🌿</div><span>Natural Materials Only</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="hero-card-main">
+          <h3 class="hero-card-title">Which community are you?</h3>
+          <div class="community-pills">
+            <div class="pill pill-1" onclick="openQuiz()">
+              <div class="pill-icon">🎨</div>
+              <span class="pill-name">Sensory Seeker</span>
+              <span class="pill-sub">HSP · Deeply Feeling</span>
+            </div>
+            <div class="pill pill-2" onclick="openQuiz()">
+              <div class="pill-icon">🌿</div>
+              <span class="pill-name">Wellness Guardian</span>
+              <span class="pill-sub">Health · Vitality</span>
+            </div>
+            <div class="pill pill-3" onclick="openQuiz()">
+              <div class="pill-icon">🌍</div>
+              <span class="pill-name">Earth Advocate</span>
+              <span class="pill-sub">Eco · Sustainable</span>
+            </div>
+            <div class="pill pill-4" onclick="openQuiz()">
+              <div class="pill-icon">🧠</div>
+              <span class="pill-name">Neuro-Harmonizer</span>
+              <span class="pill-sub">Neurodivergent</span>
+            </div>
+          </div>
+          <button class="btn btn-primary" style="width:100%" onclick="openQuiz()">Take Free 2-Min Quiz →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-inner">
+      <div><div class="stat-number">20+</div><div class="stat-label">Years Experience</div></div>
+      <div><div class="stat-number">100+</div><div class="stat-label">Spaces Optimized</div></div>
+      <div><div class="stat-number">90%</div><div class="stat-label">Client Satisfaction</div></div>
+      <div><div class="stat-number">4</div><div class="stat-label">Communities Served</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 4 COMMUNITIES -->
+<section class="section" id="communities">
+  <div class="container">
+    <div class="text-center">
+      <span class="tag">The 4 Communities</span>
+      <h2 class="section-title">Which community do you belong to?</h2>
+      <p class="section-sub">Each community has unique challenges, needs and natural material preferences. Find yours.</p>
+    </div>
+    <div class="communities-grid">
+
+      <div class="community-card card-1">
+        <div class="card-icon">🎨</div>
+        <div class="card-community-label label-1">Community 01</div>
+        <h3 class="card-name">Sensory Seeker</h3>
+        <p class="card-subtitle">Highly Sensitive Person (HSP)</p>
+        <div class="card-challenge">
+          <strong>Your Challenge</strong>
+          Beautiful spaces that still drain you. Feeling overwhelmed by environments others find "fine." Being told you are "too sensitive."
+        </div>
+        <div class="card-needs-title">Your Natural Material Needs</div>
+        <div class="needs-list">
+          <span class="need-tag need-1">Soft Lighting</span>
+          <span class="need-tag need-1">Acoustic Comfort</span>
+          <span class="need-tag need-1">Calming Colours</span>
+          <span class="need-tag need-1">Privacy Zones</span>
+        </div>
+        <button class="card-cta cta-1" onclick="openQuiz()">Get My Guide →</button>
+      </div>
+
+      <div class="community-card card-2">
+        <div class="card-icon">🌿</div>
+        <div class="card-community-label label-2">Community 02</div>
+        <h3 class="card-name">Wellness Guardian</h3>
+        <p class="card-subtitle">Health-Conscious Individual</p>
+        <div class="card-challenge">
+          <strong>Your Challenge</strong>
+          Spaces causing unexplained fatigue. Concerns about off-gassing and air quality. Poor sleep despite good habits.
+        </div>
+        <div class="card-needs-title">Your Natural Material Needs</div>
+        <div class="needs-list">
+          <span class="need-tag need-2">Zero-VOC</span>
+          <span class="need-tag need-2">Air Quality</span>
+          <span class="need-tag need-2">Circadian Lighting</span>
+          <span class="need-tag need-2">Organic Textiles</span>
+        </div>
+        <button class="card-cta cta-2" onclick="openQuiz()">Get My Guide →</button>
+      </div>
+
+      <div class="community-card card-3">
+        <div class="card-icon">🌍</div>
+        <div class="card-community-label label-3">Community 03</div>
+        <h3 class="card-name">Earth Advocate</h3>
+        <p class="card-subtitle">Environmentally-Conscious</p>
+        <div class="card-challenge">
+          <strong>Your Challenge</strong>
+          Frustrated by greenwashing. Difficulty finding truly sustainable materials. Balancing environmental values with comfort.
+        </div>
+        <div class="card-needs-title">Your Natural Material Needs</div>
+        <div class="needs-list">
+          <span class="need-tag need-3">FSC Wood</span>
+          <span class="need-tag need-3">Natural Linoleum</span>
+          <span class="need-tag need-3">Reclaimed Materials</span>
+          <span class="need-tag need-3">Local Artisan</span>
+        </div>
+        <button class="card-cta cta-3" onclick="openQuiz()">Get My Guide →</button>
+      </div>
+
+      <div class="community-card card-4">
+        <div class="card-icon">🧠</div>
+        <div class="card-community-label label-4">Community 04</div>
+        <h3 class="card-name">Neuro-Harmonizer</h3>
+        <p class="card-subtitle">Neurodivergent Individual</p>
+        <div class="card-challenge">
+          <strong>Your Challenge</strong>
+          Lighting or sounds triggering overwhelm. Unpredictable textures causing discomfort. Visual clutter creating mental chaos.
+        </div>
+        <div class="card-needs-title">Your Natural Material Needs</div>
+        <div class="needs-list">
+          <span class="need-tag need-4">Warm LED</span>
+          <span class="need-tag need-4">Cork Flooring</span>
+          <span class="need-tag need-4">Natural Acoustics</span>
+          <span class="need-tag need-4">Organised Storage</span>
+        </div>
+        <button class="card-cta cta-4" onclick="openQuiz()">Get My Guide →</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section section-alt">
+  <div class="container">
+    <div class="text-center">
+      <span class="tag tag-green">The Process</span>
+      <h2 class="section-title">Your journey from discovery to transformation</h2>
+      <p class="section-sub">A clear, personalised path using natural materials tailored to your community.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-number">1</div>
+        <h3 class="step-title">Discover Your Community</h3>
+        <p class="step-desc">Take our free 5-question quiz. Identify which of the 4 sensory-aware communities you belong to.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">2</div>
+        <h3 class="step-title">Receive Your Guide</h3>
+        <p class="step-desc">Get your personalised community guide with challenges, needs and natural material recommendations.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">3</div>
+        <h3 class="step-title">Book Consultation</h3>
+        <p class="step-desc">60-minute community-specific session covering audit, alignment roadmap and recommendations.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-number">4</div>
+        <h3 class="step-title">Transform Your Space</h3>
+        <p class="step-desc">We implement your community alignment using exclusively natural, non-toxic materials.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ SECTION -->
+<section class="quiz-section" id="quiz-section">
+  <div class="container">
+    <div class="quiz-inner">
+      <span class="quiz-tag">Free · 2 Minutes · Instant Results</span>
+      <h2 class="quiz-title">Discover Your Sensory-Aware Community Profile</h2>
+      <p class="quiz-desc">Answer 5 simple questions to discover which community you belong to and receive a personalised space alignment guide.</p>
+      <div class="quiz-communities">
+        <span class="quiz-pill">🎨 Sensory Seeker</span>
+        <span class="quiz-pill">🌿 Wellness Guardian</span>
+        <span class="quiz-pill">🌍 Earth Advocate</span>
+        <span class="quiz-pill">🧠 Neuro-Harmonizer</span>
+      </div>
+      <button class="btn" style="background:#fff;color:var(--purple);font-size:16px;padding:18px 48px" onclick="openQuiz()">Take the Free Quiz →</button>
+      <p class="quiz-note">Free · No obligation · Results emailed instantly</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <div class="text-center">
+      <span class="tag">Services &amp; Investment</span>
+      <h2 class="section-title">Community-aligned services</h2>
+      <p class="section-sub">Decoration-level transformation using natural materials. Every service tailored to your community.</p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">📋</div>
+        <h3 class="service-name">Sensory Assessment</h3>
+        <p class="service-desc">In-depth community-specific audit of your space.</p>
+        <div class="service-price">£200–500</div>
+        <p class="service-price-note">60–90 minute session</p>
+        <ul class="service-list">
+          <li>Community needs assessment</li>
+          <li>Room-by-room sensory audit</li>
+          <li>Written alignment report</li>
+          <li>Natural material recommendations</li>
+          <li>Prioritised action plan</li>
+        </ul>
+        <button class="btn btn-outline" style="width:100%" onclick="openQuiz()">Book Assessment</button>
+      </div>
+
+      <div class="service-card featured">
+        <div class="service-icon">🏠</div>
+        <h3 class="service-name">Room Transformation</h3>
+        <p class="service-desc">Complete single-room community alignment using natural materials.</p>
+        <div class="service-price">£2,000–10,000</div>
+        <p class="service-price-note">Most popular service</p>
+        <ul class="service-list">
+          <li>Full community alignment design</li>
+          <li>Natural material sourcing</li>
+          <li>Decoration implementation</li>
+          <li>Lighting optimisation</li>
+          <li>Textile &amp; furniture specification</li>
+          <li>Post-transformation review</li>
+        </ul>
+        <button class="btn" style="background:#fff;color:var(--purple);width:100%;font-family:Arial;font-weight:700" onclick="openQuiz()">Get Started</button>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🏡</div>
+        <h3 class="service-name">Whole Home</h3>
+        <p class="service-desc">Complete home transformation with every room aligned to your community.</p>
+        <div class="service-price">£15,000–50,000+</div>
+        <p class="service-price-note">Full home transformation</p>
+        <ul class="service-list">
+          <li>Whole-home sensory strategy</li>
+          <li>Every room community-aligned</li>
+          <li>Natural materials throughout</li>
+          <li>Full project management</li>
+          <li>Supplier coordination</li>
+          <li>12-month aftercare support</li>
+        </ul>
+        <button class="btn btn-outline" style="width:100%" onclick="openQuiz()">Enquire Now</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container text-center">
+    <span class="tag">About</span>
+    <h2 class="section-title">Your awareness is not a limitation</h2>
+    <p class="section-sub" style="max-width:700px">With heightened sensory awareness myself, I experience spaces the way many of my clients do. For 20+ years I've translated this into practical, beautiful design solutions using exclusively natural materials.</p>
+    <div style="max-width:800px;margin:40px auto;padding:32px;background:var(--cream);border-radius:24px;border-left:4px solid var(--purple)">
+      <p style="font-size:17px;font-style:italic;color:var(--dark);line-height:1.7">"Your sensitivity — whether sensory, wellness, environmental or neurodivergent — is sophisticated consciousness that deserves spaces designed accordingly. Natural materials. Community-specific design. Spaces that don't just look good — they do good."</p>
+      <p style="font-family:Arial;font-size:14px;color:var(--mid);margin-top:16px;font-weight:600">— Akram Khan, Founder · accentUat Design &amp; Decor</p>
+    </div>
+    <div style="display:flex;justify-content:center;gap:16px;flex-wrap:wrap">
+      <button class="btn btn-primary" onclick="openQuiz()">Discover Your Community</button>
+      <a href="mailto:hello@sensoryliving.co.uk" class="btn btn-outline">Email Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">Sensory Living</div>
+        <div class="footer-brand-sub">by accentUat Design &amp; Decor</div>
+        <p class="footer-desc">Sensory-conscious design using natural, non-toxic materials for 4 distinct communities. 20+ years experience. Dulux Select accredited. London, UK.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link">in</a>
+          <a href="#" class="social-link">P</a>
+          <a href="#" class="social-link">ig</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Communities</div>
+        <ul class="footer-links">
+          <li><a href="#communities">🎨 Sensory Seekers</a></li>
+          <li><a href="#communities">🌿 Wellness Guardians</a></li>
+          <li><a href="#communities">🌍 Earth Advocates</a></li>
+          <li><a href="#communities">🧠 Neuro-Harmonizers</a></li>
+          <li><a href="#" onclick="openQuiz()">Take the Quiz</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Sensory Assessment</a></li>
+          <li><a href="#services">Room Transformation</a></li>
+          <li><a href="#services">Whole Home</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Connect</div>
+        <ul class="footer-links">
+          <li><a href="#" onclick="openQuiz()">Free Community Quiz</a></li>
+          <li><a href="mailto:hello@sensoryliving.co.uk">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 accentUat Design &amp; Decor · Sensory Living · London, UK</p>
+    </div>
+  </div>
+</footer>
+
+<!-- QUIZ MODAL -->
+<div class="modal-overlay" id="quizModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeQuiz()">✕</button>
+
+    <!-- STEP 0 -->
+    <div class="modal-step active" id="step-0">
+      <h2 class="modal-title">Discover Your Community Profile</h2>
+      <p class="modal-sub">Answer 5 quick questions to find out which of the 4 sensory-aware communities you belong to.</p>
+      <div class="modal-progress">
+        <div class="progress-dot"></div><div class="progress-dot"></div><div class="progress-dot"></div><div class="progress-dot"></div><div class="progress-dot"></div>
+      </div>
+      <input class="modal-input" id="userName" type="text" placeholder="Your first name" />
+      <input class="modal-input" id="userEmail" type="email" placeholder="Your email address" />
+      <button class="btn btn-primary" style="width:100%" onclick="startQuiz()">Start Quiz →</button>
+      <p style="font-family:Arial;font-size:12px;color:var(--mid);margin-top:12px;text-align:center">Results emailed instantly. No spam.</p>
+    </div>
+
+    <!-- STEP 1 -->
+    <div class="modal-step" id="step-1">
+      <div class="modal-progress">
+        <div class="progress-dot done"></div><div class="progress-dot"></div><div class="progress-dot"></div><div class="progress-dot"></div><div class="progress-dot"></div>
+      </div>
+      <p class="modal-question">1 of 5 — When you walk into a space that doesn't feel right, what do you notice first?</p>
+      <div class="modal-options">
+        <button class="modal-option" onclick="selectOption(this,1,'A')"><span class="option-letter">A</span>I feel emotionally drained or overwhelmed immediately</button>
+        <button class="modal-option" onclick="selectOption(this,1,'B')"><span class="option-letter">B</span>I notice physical symptoms — headaches, fatigue or tension</button>
+        <button class="modal-option" onclick="selectOption(this,1,'C')"><span class="option-letter">C</span>I feel uneasy about the materials or environmental impact</button>
+        <button class="modal-option" onclick="selectOption(this,1,'D')"><span class="option-letter">D</span>Specific sensory triggers — lighting, sounds or textures</button>
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="goToStep(2)">Next →</button>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="modal-step" id="step-2">
+      <div class="modal-progress">
+        <div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot"></div><div class="progress-dot"></div><div class="progress-dot"></div>
+      </div>
+      <p class="modal-question">2 of 5 — What is your biggest frustration with your current space?</p>
+      <div class="modal-options">
+        <button class="modal-option" onclick="selectOption(this,2,'A')"><span class="option-letter">A</span>It looks beautiful but still drains my energy</button>
+        <button class="modal-option" onclick="selectOption(this,2,'B')"><span class="option-letter">B</span>I suspect materials are affecting my health and sleep</button>
+        <button class="modal-option" onclick="selectOption(this,2,'C')"><span class="option-letter">C</span>It doesn't reflect my environmental values</button>
+        <button class="modal-option" onclick="selectOption(this,2,'D')"><span class="option-letter">D</span>Certain sensory elements trigger discomfort</button>
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="goToStep(3)">Next →</button>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="modal-step" id="step-3">
+      <div class="modal-progress">
+        <div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot"></div><div class="progress-dot"></div>
+      </div>
+      <p class="modal-question">3 of 5 — When choosing materials for your space, what matters most?</p>
+      <div class="modal-options">
+        <button class="modal-option" onclick="selectOption(this,3,'A')"><span class="option-letter">A</span>How it feels emotionally — comfort and intuitive sense</button>
+        <button class="modal-option" onclick="selectOption(this,3,'B')"><span class="option-letter">B</span>Health impact — non-toxic and wellness supporting</button>
+        <button class="modal-option" onclick="selectOption(this,3,'C')"><span class="option-letter">C</span>Environmental impact — sustainable and biodegradable</button>
+        <button class="modal-option" onclick="selectOption(this,3,'D')"><span class="option-letter">D</span>Sensory predictability — consistent texture</button>
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="goToStep(4)">Next →</button>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="modal-step" id="step-4">
+      <div class="modal-progress">
+        <div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot"></div>
+      </div>
+      <p class="modal-question">4 of 5 — Which statement sounds most like you?</p>
+      <div class="modal-options">
+        <button class="modal-option" onclick="selectOption(this,4,'A')"><span class="option-letter">A</span>I've always felt spaces more deeply than others</button>
+        <button class="modal-option" onclick="selectOption(this,4,'B')"><span class="option-letter">B</span>Through wellness I learned spaces affect my health</button>
+        <button class="modal-option" onclick="selectOption(this,4,'C')"><span class="option-letter">C</span>My environmental values extend to my space design</button>
+        <button class="modal-option" onclick="selectOption(this,4,'D')"><span class="option-letter">D</span>My brain processes sensory info differently</button>
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="goToStep(5)">Next →</button>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="modal-step" id="step-5">
+      <div class="modal-progress">
+        <div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot done"></div><div class="progress-dot done"></div>
+      </div>
+      <p class="modal-question">5 of 5 — Your ideal space would primarily be:</p>
+      <div class="modal-options">
+        <button class="modal-option" onclick="selectOption(this,5,'A')"><span class="option-letter">A</span>A sanctuary where I feel emotionally safe and restored</button>
+        <button class="modal-option" onclick="selectOption(this,5,'B')"><span class="option-letter">B</span>A health-optimised environment supporting vitality</button>
+        <button class="modal-option" onclick="selectOption(this,5,'C')"><span class="option-letter">C</span>A sustainable haven using only natural materials</button>
+        <button class="modal-option" onclick="selectOption(this,5,'D')"><span class="option-letter">D</span>A predictable space designed for my sensory needs</button>
+      </div>
+      <button class="btn btn-primary" style="width:100%" onclick="showResult()">Reveal My Community →</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="modal-step" id="step-result">
+      <div id="resultCard"></div>
+      <button class="btn btn-primary" style="width:100%;margin-bottom:12px" onclick="closeQuiz()">Close &amp; Check Email →</button>
+      <p style="font-family:Arial;font-size:12px;color:var(--mid);text-align:center">Your guide has been sent to your inbox.</p>
+    </div>
+
+  </div>
+</div>
+
+<script>
+const answers = {};
+
+function openQuiz() {
+  document.getElementById('quizModal').classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeQuiz() {
+  document.getElementById('quizModal').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function startQuiz() {
+  var name = document.getElementById('userName').value.trim();
+  var email = document.getElementById('userEmail').value.trim();
+  if (!name) { alert('Please enter your first name'); return; }
+  if (!email || !email.includes('@')) { alert('Please enter a valid email'); return; }
+  goToStep(1);
+}
+
+function goToStep(n) {
+  document.querySelectorAll('.modal-step').forEach(function(s){ s.classList.remove('active'); });
+  document.getElementById('step-' + n).classList.add('active');
+}
+
+function selectOption(btn, step, letter) {
+  var siblings = btn.parentElement.querySelectorAll('.modal-option');
+  siblings.forEach(function(o){ o.classList.remove('selected'); });
+  btn.classList.add('selected');
+  answers[step] = letter;
+}
+
+function showResult() {
+  var counts = { A:0, B:0, C:0, D:0 };
+  for (var i = 1; i <= 5; i++) {
+    if (answers[i]) counts[answers[i]]++;
+  }
+  var max = Math.max(counts.A, counts.B, counts.C, counts.D);
+  var winner = 'A';
+  if (counts.B === max) winner = 'B';
+  else if (counts.C === max) winner = 'C';
+  else if (counts.D === max) winner = 'D';
+
+  var profiles = {
+    A: {
+      icon: '🎨', name: 'Sensory Seeker', sub: 'Highly Sensitive Person (HSP)',
+      desc: 'You experience environments more deeply than most. Your space needs soft lighting, acoustic comfort, calming colours and natural materials like clay/lime walls, wool textiles and linen.',
+      bg: '#F3F0F8', color: '#6B4E8C'
+    },
+    B: {
+      icon: '🌿', name: 'Wellness Guardian', sub: 'Health-Conscious Individual',
+      desc: 'You understand environment affects health. Your space needs zero-VOC materials, air quality optimization, circadian lighting and natural plaster, solid wood and organic textiles.',
+      bg: '#F0F5F0', color: '#2C5F3F'
+    },
+    C: {
+      icon: '🌍', name: 'Earth Advocate', sub: 'Environmentally-Conscious',
+      desc: 'You want your home to reflect planetary commitment. Your space needs FSC wood, natural linoleum, reclaimed materials and organic textiles from local artisans.',
+      bg: '#F0F5EC', color: '#2C5F3F'
+    },
+    D: {
+      icon: '🧠', name: 'Neuro-Harmonizer', sub: 'Neurodivergent Individual',
+      desc: 'Your brain processes sensory information differently. You need warm LED lighting, cork flooring, natural acoustic materials and organised storage creating predictable comfort.',
+      bg: '#F0EEFA', color: '#4A3570'
+    }
+  };
+
+  var p = profiles[winner];
+  var name = document.getElementById('userName').value.trim() || 'there';
+
+  document.getElementById('resultCard').innerHTML =
+    '<div class="result-card" style="background:' + p.bg + ';color:' + p.color + '">' +
+      '<div class="result-icon">' + p.icon + '</div>' +
+      '<div class="result-label">YOUR COMMUNITY</div>' +
+      '<h3 class="result-name" style="color:' + p.color + '">' + name + ', you\'re a ' + p.name + '!</h3>' +
+      '<p class="result-sub">' + p.sub + '</p>' +
+      '<p class="result-desc" style="color:#6B6B6B">' + p.desc + '</p>' +
+    '</div>';
+
+  goToStep('result');
+}
+
+document.getElementById('quizModal').addEventListener('click', function(e) {
+  if (e.target === this) closeQuiz();
+});
+</script>
+
+</body>
+</html>
+```
+
+---
+
